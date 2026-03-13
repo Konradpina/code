@@ -1,0 +1,21 @@
+.codedisplay{
+    display: flex;
+    justify-content: center;
+    gap: 2vh;
+    margin-bottom: 2vh;
+}
+
+.digit{
+    font-size: 10vh;
+    padding: 1vh 2vh;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 1vh,1vh,1,black;
+}
+
+button{
+    display: block;
+    margin: auto;
+    font-size: 2vh;
+    padding: 1vh 2vh;
+}
