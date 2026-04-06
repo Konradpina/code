@@ -1,3 +1,15 @@
+:root{
+    --fontcolor: rgb(233, 233, 233);
+    --backgroundcolor:rgb(0,0,0);
+    --thierdcolor:red;
+}
+
+
+body {
+    background-color: var(--backgroundcolor);
+}
+
+
 .codedisplay{
     display: flex;
     justify-content: center;
@@ -6,16 +18,58 @@
 }
 
 .digit{
-    font-size: 10vh;
+    font-size: 20vh;
     padding: 1vh 2vh;
-    border: 2px solid black;
+    border: 2px solid var(--fontcolor);
     border-radius: 10px;
-    box-shadow: 1vh,1vh,1,black;
+    box-shadow: 1vh,1vh,1,var(--fontcolor);
+    color: var(--fontcolor);
+}
+.buttondisplay{
+    display: flex;
+    justify-content: center;
+}
+button{
+    font-size: 4vh;
+    border: 2px solid var(--fontcolor);
+    padding: 1vh 2vh;
+    background-color: var(--backgroundcolor);
+    color: var(--fontcolor);
+
+}
+button:active{
+    background-color: var(--thierdcolor);
 }
 
-button{
-    display: block;
-    margin: auto;
-    font-size: 2vh;
-    padding: 1vh 2vh;
+.d1{
+    animation: Ziffer1 2s forwards;
 }
+.d2{
+    animation:blacka 0.5s forwards, Ziffer1 2s  0.5s forwards;
+}
+.d3{
+    animation:blacka 0.5s forwards,  Ziffer1 2s 1s forwards;
+}
+
+
+@keyframes Ziffer1 {
+    0%{
+        color:var(fontcolor);
+        transform: rotate3d(1,0,0,90deg);
+    }  
+    100%{
+        transform: rotate3d(0,0,0,0deg);
+        color:var(fontcolor);
+    }      
+}
+/* @keyframes blacka {
+    0%{
+        color: black;
+    }
+    50%{
+        color:red;
+    }
+    100%{
+        color: black;
+    }
+} */
